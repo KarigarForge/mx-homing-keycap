@@ -1,4 +1,4 @@
-# XDA homing keycap (F and J)
+# MX homing keycap (F and J)
 
 A 3D-printable XDA-style 1u keycap for MX-style switches, with a raised homing bar for the F and J keys. Made for a keyboard whose blank caps had no homing bumps, so touch typing works without looking down.
 
@@ -8,10 +8,10 @@ It's a parametric OpenSCAD model: every size is a setting in the Customizer.
 
 | File | What it is |
 | --- | --- |
-| `xda_homing_keycap.scad` | The source. Open it in OpenSCAD. |
-| `stl/xda-homing-keycap-bar.stl` | Homing bar version (print two, for F and J) |
-| `stl/xda-homing-keycap-dot.stl` | Homing dot version |
-| `stl/xda-keycap-plain.stl` | Plain cap, no bump |
+| `mx_homing_keycap.scad` | The source. Open it in OpenSCAD. |
+| `stl/mx-homing-keycap-bar.stl` | Homing bar version (print two, for F and J) |
+| `stl/mx-homing-keycap-dot.stl` | Homing dot version |
+| `stl/mx-keycap-plain.stl` | Plain cap, no bump |
 
 ## Sizes
 
